@@ -1,0 +1,137 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Estilos para el botón de abrir modal */
+#abrirModalBtn {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#abrirModalBtn:hover {
+    background-color: #0056b3;
+}
+
+
+/* Estilos para el Modal (la ventana emergente) */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed; /* Permanece en su lugar incluso al hacer scroll */
+    z-index: 1; /* Se superpone a otros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Ancho completo */
+    height: 100%; /* Alto completo */
+    overflow: auto; /* Permite scroll si el contenido es demasiado grande */
+    background-color: rgba(0,0,0,0.4); /* Fondo semi-transparente oscuro */
+    justify-content: center; /* Centra el contenido horizontalmente (si se usa flex) */
+    align-items: center; /* Centra el contenido verticalmente (si se usa flex) */
+}
+
+/* Contenido del Modal */
+.modal-content {
+    background-color: #fefefe;
+    margin: auto; /* Centra el div en la página */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Podrías ajustar esto para tabletas/escritorio */
+    max-width: 500px; /* Ancho máximo para el modal */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    position: relative; /* Necesario para posicionar el botón de cerrar */
+}
+
+/* Botón de cerrar */
+.close-button {
+    color: #aaa;
+    float: right; /* Lo alinea a la derecha */
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute; /* Permite posicionarlo dentro del modal-content */
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Estilos para el formulario dentro del modal */
+#reservaEntradasFormInModal h5, #reservaEntradasFormInModal h6 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#reservaEntradasFormInModal div {
+    margin-bottom: 15px;
+}
+
+#reservaEntradasFormInModal label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+#reservaEntradasFormInModal input[type="text"],
+#reservaEntradasFormInModal input[type="number"],
+#reservaEntradasFormInModal select {
+    width: calc(100% - 20px); /* Ancho completo menos el padding */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Incluye padding y borde en el ancho total */
+}
+
+#reservaEntradasFormInModal hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+#reservaEntradasFormInModal button[type="submit"],
+#reservaEntradasFormInModal button[type="button"] {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+#reservaEntradasFormInModal button[type="submit"] {
+    background-color: #28a745; /* Verde para confirmar */
+    color: white;
+}
+
+#reservaEntradasFormInModal button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+#reservaEntradasFormInModal button[type="button"]#cancelarFormularioModal {
+    background-color: #dc3545; /* Rojo para cancelar */
+    color: white;
+}
+
+#reservaEntradasFormInModal button[type="button"]#cancelarFormularioModal:hover {
+    background-color: #c82333;
+}
